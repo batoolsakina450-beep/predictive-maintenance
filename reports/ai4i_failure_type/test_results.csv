@@ -1,0 +1,5 @@
+,CV (train),Test,difference
+accuracy,0.988,0.968,-0.02
+precision_macro,0.99,0.964,-0.026
+recall_macro,0.986,0.969,-0.017
+f1_macro,0.987,0.965,-0.022

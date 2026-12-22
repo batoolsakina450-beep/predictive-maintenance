@@ -1,0 +1,5 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,f1_macro_std
+Random Forest,0.98,0.979,0.976,0.976,0.015
+Decision Tree,0.951,0.955,0.941,0.944,0.038
+Logistic Regression,0.951,0.944,0.946,0.942,0.045
+Dummy (most frequent),0.348,0.087,0.25,0.129,0.001

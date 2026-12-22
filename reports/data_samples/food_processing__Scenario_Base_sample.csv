@@ -1,0 +1,57 @@
+Unnamed: 0,Unplanned Downtime Data 2024–2025,Unnamed: 2,Unnamed: 3,Unnamed: 4,Unnamed: 5
+ID,Date,Production Line,Machine,Detailed Description,Downtime Hours
+1,2024-01-15 00:00:00,Chocolates,Industrial Oven,Problems with the thermostat or excessive overheating of the equipment.,10
+2,2024-01-27 00:00:00,Chocolates,Cooling Tunnel,Failure to update wear patterns after previous failures.,21
+3,2024-02-03 00:00:00,Chocolates,Cooling Tunnel,The schedule did not adequately include critical parts; tasks were omitted or not adjusted according to actual wear.,22
+4,2024-02-14 00:00:00,Chocolates,Kettle,Problems in the machine’s automatic control system.,15
+5,2024-02-28 00:00:00,Chocolates,Industrial Oven,Malfunction of the motor or mechanical components of the oven.,9
+6,2024-03-10 00:00:00,Chocolates,Kettle,Pressure reduction or interruption in the steam circuit.,8
+7,2024-03-22 00:00:00,Chocolates,Tempering Machine,Failure in pressure machinery or wear of its components.,7
+8,2024-04-05 00:00:00,Chocolates,Cooling Tunnel,Maintenance frequency was not adjusted to the actual workload of the equipment.,32
+9,2024-04-18 00:00:00,Chocolates,Cooling Tunnel,Tasks were recorded as completed without clear evidence of execution.,25
+10,2024-04-30 00:00:00,Chocolates,Industrial Oven,Accumulation of residues or inadequate equipment cleaning.,13
+11,2024-05-11 00:00:00,Chocolates,Coding Machine,Malfunction of the printing system or blockage in the coding mechanism.,6
+12,2024-05-23 00:00:00,Chocolates,Melter,Excessive temperature triggering the safety system and stopping the equipment.,15
+13,2024-06-02 00:00:00,Chocolates,Kettle,Obstruction in inlet or outlet valves.,11
+14,2024-06-15 00:00:00,Chocolates,Tempering Machine,Problems in pressure or heating mechanisms.,9
+15,2024-06-28 00:00:00,Chocolates,Kettle,Problems in temperature control or thermostat malfunction.,14
+16,2024-07-07 00:00:00,Chocolates,Cooling Tunnel,"Incomplete checklists, omitting critical points such as sensors and gear reducers.",8
+17,2024-07-19 00:00:00,Chocolates,Industrial Oven,Deficiency in gas or energy flow used for heating.,10
+18,2024-07-31 00:00:00,Chocolates,Melter,Material accumulation or obstruction in the outlet duct.,17
+19,2024-08-12 00:00:00,Chocolates,Industrial Oven,Thermostat failure or equipment overheating.,9
+20,2024-09-15 00:00:00,Chocolates,Cooling Tunnel,Wear patterns were not updated after previous failures.,20
+21,2024-09-25 00:00:00,Chocolates,Cooling Tunnel,The schedule did not properly consider key parts; tasks were omitted or not updated based on real wear.,23
+22,2024-10-06 00:00:00,Chocolates,Kettle,Misalignment in the machine’s automatic controls.,18
+23,2024-10-19 00:00:00,Chocolates,Industrial Oven,Failure in the motor or mechanical components of the oven.,11
+24,2024-10-29 00:00:00,Chocolates,Kettle,Pressure loss or interruption in the steam system.,9
+25,2024-11-07 00:00:00,Chocolates,Tempering Machine,Failure in pressure machinery or component wear.,9
+26,2024-11-18 00:00:00,Chocolates,Cooling Tunnel,Maintenance frequency was not adjusted to the actual workload.,33
+27,2024-12-03 00:00:00,Chocolates,Cooling Tunnel,Tasks were marked as completed without clear evidence of execution.,27
+28,2024-12-15 00:00:00,Chocolates,Industrial Oven,Accumulation of residues or insufficient cleaning.,18
+29,2024-12-27 00:00:00,Chocolates,Coding Machine,Failure in the printing system or blockage in the coding mechanism.,9
+30,2025-01-01 00:00:00,Chocolates,Melter,Excessive temperature causing safety shutdown.,17
+31,2025-01-05 00:00:00,Chocolates,Kettle,Jamming or blockage in inlet or outlet valves.,13
+32,2025-01-19 00:00:00,Chocolates,Tempering Machine,Failure in pressure or heating mechanisms.,13
+33,2025-01-30 00:00:00,Chocolates,Kettle,Problems in temperature control or thermostat malfunction.,16
+34,2025-02-08 00:00:00,Chocolates,Cooling Tunnel,Incomplete checklists: critical points such as sensors and reducers were missing.,11
+35,2025-02-23 00:00:00,Chocolates,Industrial Oven,Deficiency in gas or energy flow used for heating.,11
+36,2025-03-13 00:00:00,Chocolates,Melter,Material accumulation or obstruction in the outlet duct.,18
+37,2025-03-17 00:00:00,Chocolates,Tempering Machine,Failure in the ventilation system or lack of cooling.,12
+38,2025-03-26 00:00:00,Chocolates,Cooling Tunnel,Ineffective general maintenance; critical zones were not addressed.,13
+39,2025-04-09 00:00:00,Chocolates,Coding Machine,Software issues or problems with reading sensors.,14
+40,2025-04-15 00:00:00,Chocolates,Cooling Tunnel,Lack of an adequate list of approved suppliers.,12
+41,2025-04-22 00:00:00,Chocolates,Industrial Oven,Interruption in the electrical power supply.,12
+42,2025-04-28 00:00:00,Chocolates,Cooling Tunnel,Replacement of high operational-risk parts was not prioritized.,24
+43,2025-05-01 00:00:00,Chocolates,Tempering Machine,Obstruction or leakage in the cold air system.,18
+44,2025-05-14 00:00:00,Chocolates,Cooling Tunnel,Lack of timely technical inspection allowed failures to evolve unchecked.,20
+45,2025-05-30 00:00:00,Chocolates,Melter,Failure in the thermostat system or control valve.,25
+46,2025-06-11 00:00:00,Chocolates,Industrial Oven,Electrical connection loss or system overload.,9
+47,2025-06-12 00:00:00,Chocolates,Tempering Machine,Deficiency in the alignment system or incorrect adjustment of parts.,27
+48,2025-06-25 00:00:00,Chocolates,Melter,Power supply issue or electrical system failure.,23
+49,2025-07-06 00:00:00,Chocolates,Tempering Machine,Temperature or thermostat misalignment preventing proper cooling.,15
+50,2025-07-20 00:00:00,Chocolates,Cooling Tunnel,No real wear data were available; values were only theoretical.,33
+51,2025-07-27 00:00:00,Chocolates,Cooling Tunnel,"Spare part ordering was performed post-failure, causing prolonged downtime.",20
+52,2025-07-31 00:00:00,Chocolates,Kettle,Ingredient overload or failure in the heating system.,14
+53,2025-08-02 00:00:00,Chocolates,Cooling Tunnel,No minimum stock level was defined for critical spare parts.,11
+54,2025-08-09 00:00:00,Chocolates,Cooling Tunnel,Process variability (chocolate density) was not considered in the analysis.,25
+55,2025-08-24 00:00:00,Chocolates,Tempering Machine,Electrical power interruption or motor-related issue.,10

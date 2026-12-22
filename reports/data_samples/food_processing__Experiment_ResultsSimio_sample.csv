@@ -1,0 +1,101 @@
+Scenario,Object Type,Object Name,Data Source,Time Period,Category,Data Item,Statistic Type,Average,Minimum,Maximum,Half Width,Standard Deviation
+As Is,Combiner,Combiner_Ing,MemberInputBuffer,Run,Content,NumberInStation,Average,0.038234135,0.0,0.60860038,0.025427583,0.109556878
+As Is,Combiner,Combiner_Ing,MemberInputBuffer,Run,Content,NumberInStation,Maximum,3.853333333,1.0,21.0,1.063382117,4.581671279
+As Is,Combiner,Combiner_Ing,MemberInputBuffer,Run,Content,NumberInStation,Minimum,0.0,0.0,0.0,0.0,0.0
+As Is,Combiner,Combiner_Ing,MemberInputBuffer,Run,HoldingTime,TimeInStation,Average (Hours),0.000371408,0.0,0.005840228,0.000245963,0.001059752
+As Is,Combiner,Combiner_Ing,MemberInputBuffer,Run,HoldingTime,TimeInStation,Maximum (Hours),0.029644324,0.0,0.171656585,0.009658168,0.041613028
+As Is,Combiner,Combiner_Ing,MemberInputBuffer,Run,HoldingTime,TimeInStation,Minimum (Hours),0.0,0.0,0.0,0.0,0.0
+As Is,Combiner,Combiner_Ing,MemberInputBuffer,Run,Throughput,NumberEntered,Total,2452.053333,2332.0,2575.0,10.49834409,45.2329984
+As Is,Combiner,Combiner_Ing,MemberInputBuffer,Run,Throughput,NumberExited,Total,2452.053333,2332.0,2575.0,10.49834409,45.2329984
+As Is,Combiner,Combiner_Ing,OutputBuffer,Run,Throughput,NumberEntered,Total,2452.053333,2332.0,2575.0,10.49834409,45.2329984
+As Is,Combiner,Combiner_Ing,OutputBuffer,Run,Throughput,NumberExited,Total,2452.053333,2332.0,2575.0,10.49834409,45.2329984
+As Is,Combiner,Combiner_Ing,ParentInputBuffer,Run,Content,NumberInStation,Average,214.6244948,109.1291095,311.9171821,10.94705967,47.1663272
+As Is,Combiner,Combiner_Ing,ParentInputBuffer,Run,Content,NumberInStation,Maximum,428.8666667,240.0,583.0,18.47472362,79.5999004
+As Is,Combiner,Combiner_Ing,ParentInputBuffer,Run,Content,NumberInStation,Minimum,0.0,0.0,0.0,0.0,0.0
+As Is,Combiner,Combiner_Ing,ParentInputBuffer,Run,HoldingTime,TimeInStation,Average (Hours),1.789289745,0.951272715,2.540348504,0.086856433,0.374228244
+As Is,Combiner,Combiner_Ing,ParentInputBuffer,Run,HoldingTime,TimeInStation,Maximum (Hours),3.574762585,2.249236287,5.021078813,0.151561995,0.653017601
+As Is,Combiner,Combiner_Ing,ParentInputBuffer,Run,HoldingTime,TimeInStation,Minimum (Hours),0.001112945,0.0,0.023241777,0.000848099,0.003654106
+As Is,Combiner,Combiner_Ing,ParentInputBuffer,Run,Throughput,NumberEntered,Total,2874.746667,2732.0,3014.0,14.09631458,61351600000000.0
+As Is,Combiner,Combiner_Ing,ParentInputBuffer,Run,Throughput,NumberExited,Total,2452.053333,2332.0,2575.0,10.49834409,45.2329984
+As Is,Combiner,Combiner_Ing,Processing,Run,Throughput,NumberEntered,Total,2452.053333,2332.0,2575.0,10.49834409,45.2329984
+As Is,Combiner,Combiner_Ing,Processing,Run,Throughput,NumberExited,Total,2452.053333,2332.0,2575.0,10.49834409,45.2329984
+As Is,Combiner,Combiner_Ing,[Resource],Run,Capacity,ScheduledUtilization,Percent,0.0,0.0,0.0,0.0,0.0
+As Is,Combiner,Combiner_Ing,[Resource],Run,Capacity,UnitsAllocated,Total,2452.053333,2332.0,2575.0,10.49834409,45.2329984
+As Is,Combiner,Combiner_Ing,[Resource],Run,Capacity,UnitsScheduled,Average,1.0,1.0,1.0,0.0,0.0
+As Is,Combiner,Combiner_Ing,[Resource],Run,Capacity,UnitsScheduled,Maximum,1.0,1.0,1.0,0.0,0.0
+As Is,Combiner,Combiner_Ing,[Resource],Run,Capacity,UnitsScheduled,Minimum,1.0,1.0,1.0,0.0,0.0
+As Is,Combiner,Combiner_Ing,[Resource],Run,Capacity,UnitsUtilized,Average,0.0,0.0,0.0,0.0,0.0
+As Is,Combiner,Combiner_Ing,[Resource],Run,Capacity,UnitsUtilized,Maximum,1.0,1.0,1.0,0.0,0.0
+As Is,Combiner,Combiner_Ing,[Resource],Run,Capacity,UnitsUtilized,Minimum,0.0,0.0,0.0,0.0,0.0
+As Is,Combiner,Combiner_Ing,[Resource],Run,ResourceState,TimeStarved,Average (Hours),24.0,24.0,24.0,0.0,0.0
+As Is,Combiner,Combiner_Ing,[Resource],Run,ResourceState,TimeStarved,Occurrences,1.0,1.0,1.0,0.0,0.0
+As Is,Combiner,Combiner_Ing,[Resource],Run,ResourceState,TimeStarved,Percent,100.0,100.0,100.0,0.0,0.0
+As Is,Combiner,Combiner_Ing,[Resource],Run,ResourceState,TimeStarved,Total (Hours),24.0,24.0,24.0,0.0,0.0
+As Is,Combiner,Filling,MemberInputBuffer,Run,Content,NumberInStation,Average,0.008528319,0.0,0.106316031,0.003722825,0.016040106
+As Is,Combiner,Filling,MemberInputBuffer,Run,Content,NumberInStation,Maximum,2.305333333,1.0,7.7,0.33228495,1.431677653
+As Is,Combiner,Filling,MemberInputBuffer,Run,Content,NumberInStation,Minimum,0.0,0.0,0.0,0.0,0.0
+As Is,Combiner,Filling,MemberInputBuffer,Run,HoldingTime,TimeInStation,Average (Hours),8.3417e-05,0.0,0.00102845,3.61e-05,0.000155683
+As Is,Combiner,Filling,MemberInputBuffer,Run,HoldingTime,TimeInStation,Maximum (Hours),0.020325647,0.0,0.062568392,0.002994751,0.012903137
+As Is,Combiner,Filling,MemberInputBuffer,Run,HoldingTime,TimeInStation,Minimum (Hours),0.0,0.0,0.0,0.0,0.0
+As Is,Combiner,Filling,MemberInputBuffer,Run,Throughput,NumberEntered,Total,1716.353333,1631.7,1802.5,7.34624074,31.65189603
+As Is,Combiner,Filling,MemberInputBuffer,Run,Throughput,NumberExited,Total,1716.353333,1631.7,1802.5,7.34624074,31.65189603
+As Is,Combiner,Filling,OutputBuffer,Run,Throughput,NumberEntered,Total,1715.541333,1631.0,1802.5,7.347320514,31.65654833
+As Is,Combiner,Filling,OutputBuffer,Run,Throughput,NumberExited,Total,1715.541333,1631.0,1802.5,7.347320514,31.65654833
+As Is,Combiner,Filling,ParentInputBuffer,Run,Content,NumberInStation,Average,254.6585345,192.2030465,315.4364854,6.497558986,27.99527933
+As Is,Combiner,Filling,ParentInputBuffer,Run,Content,NumberInStation,Maximum,520.0626667,392.7,613.9,11.24226682,48.43825206
+As Is,Combiner,Filling,ParentInputBuffer,Run,Content,NumberInStation,Minimum,0.0,0.0,0.0,0.0,0.0
+As Is,Combiner,Filling,ParentInputBuffer,Run,HoldingTime,TimeInStation,Average (Hours),1.907652132,1.439272358,2.368430915,0.046621652,0.200873309
+As Is,Combiner,Filling,ParentInputBuffer,Run,HoldingTime,TimeInStation,Maximum (Hours),3.854178507,3.046580694,4.711617651,0.082198332,0.354158425
+As Is,Combiner,Filling,ParentInputBuffer,Run,HoldingTime,TimeInStation,Minimum (Hours),0.000358256,0.0,0.01457162,0.00050759,0.002186993
+As Is,Combiner,Filling,ParentInputBuffer,Run,Throughput,NumberEntered,Total,2234.838667,2151.1,2308.6,8.558104007,36.87331084
+As Is,Combiner,Filling,ParentInputBuffer,Run,Throughput,NumberExited,Total,1715.952,1631.7,1802.5,7.353098622,31.6814438
+As Is,Combiner,Filling,Processing,Run,Content,NumberInStation,Average,0.357446643,0.339844288,0.375520833,0.00153088,0.006595926
+As Is,Combiner,Filling,Processing,Run,Content,NumberInStation,Maximum,1.0,1.0,1.0,0.0,0.0
+As Is,Combiner,Filling,Processing,Run,Content,NumberInStation,Minimum,0.0,0.0,0.0,0.0,0.0
+As Is,Combiner,Filling,Processing,Run,HoldingTime,TimeInStation,Average (Hours),0.0035,0.0035,0.0035,2.09e-18,8.99e-18
+As Is,Combiner,Filling,Processing,Run,HoldingTime,TimeInStation,Maximum (Hours),0.0035,0.0035,0.0035,0.0,0.0
+As Is,Combiner,Filling,Processing,Run,HoldingTime,TimeInStation,Minimum (Hours),0.0035,0.0035,0.0035,0.0,0.0
+As Is,Combiner,Filling,Processing,Run,Throughput,NumberEntered,Total,1715.952,1631.7,1802.5,7.353098622,31.6814438
+As Is,Combiner,Filling,Processing,Run,Throughput,NumberExited,Total,1715.541333,1631.0,1802.5,7.347320514,31.65654833
+As Is,Combiner,Filling,[Resource],Run,Capacity,ScheduledUtilization,Percent,35.74466426,33.98442877,37.55208333,0.153088021,0.659592612
+As Is,Combiner,Filling,[Resource],Run,Capacity,UnitsAllocated,Total,1715.952,1631.7,1802.5,7.353098622,31.6814438
+As Is,Combiner,Filling,[Resource],Run,Capacity,UnitsScheduled,Average,1.0,1.0,1.0,0.0,0.0
+As Is,Combiner,Filling,[Resource],Run,Capacity,UnitsScheduled,Maximum,1.0,1.0,1.0,0.0,0.0
+As Is,Combiner,Filling,[Resource],Run,Capacity,UnitsScheduled,Minimum,1.0,1.0,1.0,0.0,0.0
+As Is,Combiner,Filling,[Resource],Run,Capacity,UnitsUtilized,Average,0.357446643,0.339844288,0.375520833,0.00153088,0.006595926
+As Is,Combiner,Filling,[Resource],Run,Capacity,UnitsUtilized,Maximum,1.0,1.0,1.0,0.0,0.0
+As Is,Combiner,Filling,[Resource],Run,Capacity,UnitsUtilized,Minimum,0.0,0.0,0.0,0.0,0.0
+As Is,Combiner,Filling,[Resource],Run,ResourceState,TimeProcessing,Average (Hours),0.007148228,0.006646635,0.007716182,4.8e-05,0.000206827
+As Is,Combiner,Filling,[Resource],Run,ResourceState,TimeProcessing,Occurrences,840.4666667,800.8,892.5,4.059140866,17.48914979
+As Is,Combiner,Filling,[Resource],Run,ResourceState,TimeProcessing,Percent,35.74466426,33.98442877,37.55208333,0.153088021,0.659592612
+As Is,Combiner,Filling,[Resource],Run,ResourceState,TimeProcessing,Total (Hours),8.578719423,8.156262905,9.0125,0.036741125,0.158302227
+As Is,Combiner,Filling,[Resource],Run,ResourceState,TimeStarved,Average (Hours),0.006847598,0.006367176,0.007261598,4.31e-05,0.000185582
+As Is,Combiner,Filling,[Resource],Run,ResourceState,TimeStarved,Occurrences,84156.0,800.8,892.5,4.057684237,17.48287378
+As Is,Combiner,Filling,[Resource],Run,ResourceState,TimeStarved,Percent,34.25533574,32.44791667,36.01557123,0.153088021,0.659592612
+As Is,Combiner,Filling,[Resource],Run,ResourceState,TimeStarved,Total (Hours),8.221280577,7.7875,8.643737095,0.036741125,0.158302227
+As Is,Combiner,Packaging,MemberInputBuffer,Run,Content,NumberInStation,Average,0.030467408,0.0,174154000000000.0,0.02768907,0.119300686
+As Is,Combiner,Packaging,MemberInputBuffer,Run,Content,NumberInStation,Maximum,1.661333333,1.0,14.7,0.629667758,2.712976491
+As Is,Combiner,Packaging,MemberInputBuffer,Run,Content,NumberInStation,Minimum,0.0,0.0,0.0,0.0,0.0
+As Is,Combiner,Packaging,MemberInputBuffer,Run,HoldingTime,TimeInStation,Average (Hours),0.000296545,0.0,0.00754352,0.000269568,0.001161457
+As Is,Combiner,Packaging,MemberInputBuffer,Run,HoldingTime,TimeInStation,Maximum (Hours),0.009763132,0.0,0.139922822,0.006159048,0.026536775
+As Is,Combiner,Packaging,MemberInputBuffer,Run,HoldingTime,TimeInStation,Minimum (Hours),0.0,0.0,0.0,0.0,0.0
+As Is,Combiner,Packaging,MemberInputBuffer,Run,Throughput,NumberEntered,Total,1715.504,1631.0,1802.5,7.344017899,31.64231874
+As Is,Combiner,Packaging,MemberInputBuffer,Run,Throughput,NumberExited,Total,1715.504,1631.0,1802.5,7.344017899,31.64231874
+As Is,Combiner,Packaging,OutputBuffer,Run,Throughput,NumberEntered,Total,285.5533333,271.6,300.3,1.235094838,5.32150998
+As Is,Combiner,Packaging,OutputBuffer,Run,Throughput,NumberExited,Total,285.5533333,271.6,300.3,1.235094838,5.32150998
+As Is,Combiner,Packaging,ParentInputBuffer,Run,Content,NumberInStation,Average,9.359000559,3.747759908,18.83411767,0.647730774,2.790802513
+As Is,Combiner,Packaging,ParentInputBuffer,Run,Content,NumberInStation,Maximum,18.27466667,7.0,31.5,1.158264486,4.990479946
+As Is,Combiner,Packaging,ParentInputBuffer,Run,Content,NumberInStation,Minimum,0.0,0.0,0.0,0.0,0.0
+As Is,Combiner,Packaging,ParentInputBuffer,Run,HoldingTime,TimeInStation,Average (Hours),0.521780795,0.209211669,1.066978152,0.036739052,0.158293297
+As Is,Combiner,Packaging,ParentInputBuffer,Run,HoldingTime,TimeInStation,Maximum (Hours),0.996530127,0.36810244,1.73194517,0.064210851,0.276657853
+As Is,Combiner,Packaging,ParentInputBuffer,Run,HoldingTime,TimeInStation,Minimum (Hours),0.042662826,0.0,0.08380394,0.005105006,0.021995347
+As Is,Combiner,Packaging,ParentInputBuffer,Run,Throughput,NumberEntered,Total,302.708,302.4,303.1,0.081189261,0.34981076
+As Is,Combiner,Packaging,ParentInputBuffer,Run,Throughput,NumberExited,Total,285.6373333,271.6,300.3,1.221025304,5.260890207
+As Is,Combiner,Packaging,Processing,Run,Content,NumberInStation,Average,0.11897331,0.113211175,0.125651651,0.00053173,0.002291004
+As Is,Combiner,Packaging,Processing,Run,Content,NumberInStation,Maximum,1.0,1.0,1.0,0.0,0.0
+As Is,Combiner,Packaging,Processing,Run,Content,NumberInStation,Minimum,0.0,0.0,0.0,0.0,0.0
+As Is,Combiner,Packaging,Processing,Run,HoldingTime,TimeInStation,Average (Hours),0.006998673,0.006944798,0.007051224,5.7e-06,2.46e-05
+As Is,Combiner,Packaging,Processing,Run,HoldingTime,TimeInStation,Maximum (Hours),0.008099688,0.007991402,0.008157231,9.65e-06,4.16e-05
+As Is,Combiner,Packaging,Processing,Run,HoldingTime,TimeInStation,Minimum (Hours),0.00590182,0.005836033,0.006009123,8.83e-06,3.8e-05
+As Is,Combiner,Packaging,Processing,Run,Throughput,NumberEntered,Total,285.6373333,271.6,300.3,1.221025304,5.260890207
+As Is,Combiner,Packaging,Processing,Run,Throughput,NumberExited,Total,285.5533333,271.6,300.3,1.235094838,5.32150998

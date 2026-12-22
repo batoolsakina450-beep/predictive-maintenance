@@ -1,0 +1,6 @@
+,CV (train),Test,difference
+accuracy,0.824,0.827,0.003
+precision,0.231,0.249,0.018
+recall,0.353,0.396,0.043
+f1,0.279,0.306,0.027
+roc_auc,0.72,0.739,0.019
