@@ -69,7 +69,7 @@ def predict(name, model, machine):
     return predict_multiclass(model, machine)
 
 def examples_from_test(name):
-"""One healthy and one failed machine from the held-out test set."""
+    """One healthy and one failed machine from the held-out test set."""
     target = DATASETS[name]["target"]
     test = pd.read_csv(processed_dir(name) / "test.csv")
     examples = {}
