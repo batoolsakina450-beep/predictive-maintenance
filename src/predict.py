@@ -1,7 +1,7 @@
 import joblib
 import pandas as pd
 
-from src.config import DATASETS, model_file
+from src.config import DATASETS, model_file , processed_dir
 
 # (minimum probability, risk level, maintenance action)
 RISK_LEVELS = [
@@ -68,6 +68,15 @@ def predict(name, model, machine):
         return predict_binary(model, machine)
     return predict_multiclass(model, machine)
 
+def examples_from_test(name):
+"""One healthy and one failed machine from the held-out test set."""
+    target = DATASETS[name]["target"]
+    test = pd.read_csv(processed_dir(name) / "test.csv")
+    examples = {}
+    for label, title in [(0, "Actual: No failure"), (1, "Actual: Failure")]:
+        row = test[test[target] == label].iloc[0]
+        examples[title] = row.drop(target).to_dict()
+    return examples
 
 if __name__ == "__main__":
     examples = {
@@ -91,5 +100,15 @@ if __name__ == "__main__":
         print(name, "| inputs:", input_columns(model))
         print("=" * 60)
         for title, machine in examples.items():
+            print(f"{title}: {predict(name, model, machine)}")
+        print()
+            
+    # Food and SCANIA: rows from the test set, so the answer can be checked
+    for name in ["food", "scania"]:
+        model = load_model(name)
+        print("=" * 60)
+        print(name, "| number of inputs:", len(input_columns(model)))
+        print("=" * 60)
+        for title, machine in examples_from_test(name).items():
             print(f"{title}: {predict(name, model, machine)}")
         print()
