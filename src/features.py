@@ -16,9 +16,9 @@ def add_engineered_features(df):
 
 
 if __name__ == "__main__":
-    from src.ai4i.data_loader import load_xy
+       from src.datasets import load_dataset
 
-    X, _ = load_xy()
+    X, _ = load_dataset("ai4i")
     X_new = add_engineered_features(X)
 
     print("Before :", X.shape)
