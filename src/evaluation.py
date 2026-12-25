@@ -1,4 +1,5 @@
 import matplotlib.pyplot as plt
+import pandas as pd
 from sklearn.metrics import (
     ConfusionMatrixDisplay,
     accuracy_score,
@@ -50,3 +51,43 @@ def plot_confusion_matrix(y, y_pred, path,
     fig.savefig(path, dpi=120, bbox_inches="tight")
     plt.close(fig)
     print("Saved:", path)
+
+def plot_feature_importance(model, path, title, top_n=10):
+    """Save a bar chart of the inputs the Random Forest used most."""
+
+    names = model.named_steps["prep"].get_feature_names_out()
+    values = model.named_steps["model"].feature_importances_
+
+    importance = pd.Series(values, index=names).sort_values(
+        ascending=False
+    ).head(top_n)
+
+    fig, ax = plt.subplots(figsize=(7, 4))
+    ax.barh(importance.index[::-1], importance.values[::-1])
+
+    ax.set_xlabel("Importance")
+    ax.set_title(title)
+
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fig.savefig(path, dpi=120, bbox_inches="tight")
+    plt.close(fig)
+
+    print("Saved:", path)
+    return importance
+
+
+if __name__ == "__main__":
+
+    from src.config import DATASETS, report_dir
+    from src.predict import load_model
+
+    for name in DATASETS:
+        path = report_dir(name) / "feature_importance.png"
+
+        importance = plot_feature_importance(
+            load_model(name),
+            path,
+            f"{name}: most important inputs"
+        )
+
+        print(importance.round(3).to_string(), "\n")                             
